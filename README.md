@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=210&color=0:000000,50:0B1120,100:38BDF8&text=Muhammad%20Yudya%20A%20Hasibuan&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Flask%20Development%20%E2%80%A2%20IoT%20System%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20GIS%20%E2%80%A2%20UI%2FUX%20Design&descSize=15&descColor=E2E8F0&descAlignY=66" width="100%" />
+  <img src="./assets/hero-3d.svg" alt="Muhammad Yudya A Hasibuan 3D Isometric Hero" width="100%" />
 </div>
 
 <p align="center">
@@ -19,8 +19,16 @@
 ## About Me
 
 - 💻 Software developer & researcher focusing on **Web Engineering**, **Machine Learning**, **IoT Systems**, and **GIS Recommendation Systems**.
-- 🎨 Interested in clean **UI/UX Design**, interactive data visualization, and scalable backend architectures.
-- 🛠️ Comfortable building end-to-end systems from **Python (Flask / Django / ML)** and **TypeScript (Next.js / React)** to **Docker & Cloud**.
+- 🎨 Interested in clean **UI/UX Design**, 3D interactive data visualization, and scalable backend architectures.
+- 🛠️ Building end-to-end systems from **Python (Flask / Django / ML)** and **TypeScript (Next.js / React)** to **Docker & Cloud**.
+
+---
+
+## 3D GitHub Contribution Skyline
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-view.svg" alt="3D GitHub Contribution Skyline" width="100%" />
+</p>
 
 ---
 
