@@ -1,39 +1,26 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=210&color=0:000000,50:0B1120,100:38BDF8&text=Muhammad%20Yudya%20A%20Hasibuan&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Machine%20Learning%20%E2%80%A2%20Computer%20Vision%20%E2%80%A2%20GIS%20%E2%80%A2%20IoT%20%E2%80%A2%20Next.js%20%26%20Flask&descSize=16&descColor=E2E8F0&descAlignY=66" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=210&color=0:000000,50:0B1120,100:38BDF8&text=Muhammad%20Yudya%20A%20Hasibuan&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Flask%20Development%20%E2%80%A2%20IoT%20System%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20GIS%20%E2%80%A2%20UI%2FUX%20Design&descSize=15&descColor=E2E8F0&descAlignY=66" width="100%" />
 </div>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=IBM+Plex+Mono&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Building+AlgoLab+%E2%80%94+3D+Algorithm+Encyclopedia;Machine+Learning+%26+Computer+Vision+Systems;Flask+%E2%80%A2+Next.js+%E2%80%A2+IoT+%E2%80%A2+GIS+Recommendation" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=IBM+Plex+Mono&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Full-Stack+%26+AI+Developer;Machine+Learning+%E2%80%A2+Computer+Vision+%E2%80%A2+GIS+Systems;Flask+%E2%80%A2+Next.js+%E2%80%A2+IoT+%E2%80%A2+UI%2FUX+Design" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://algolab-sepia.vercel.app">
-    <img src="https://img.shields.io/badge/Live_Project-AlgoLab_3D-38BDF8?style=for-the-badge&logo=vercel&logoColor=000000" alt="AlgoLab Live" />
-  </a>
-  <a href="https://github.com/YudaHasibuan/ensiklopedia-Algo-Informatika">
-    <img src="https://img.shields.io/badge/Repo-Ensiklopedia_Algoritma-181818?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="AlgoLab Repo" />
-  </a>
   <a href="https://komarev.com/ghpvc/?username=YudaHasibuan">
-    <img src="https://komarev.com/ghpvc/?username=YudaHasibuan&label=Profile%20Views&color=10B981&style=for-the-badge" alt="YudaHasibuan's profile views" />
+    <img src="https://komarev.com/ghpvc/?username=YudaHasibuan&label=Profile%20Views&color=38BDF8&style=for-the-badge" alt="YudaHasibuan's profile views" />
   </a>
 </p>
 
 ---
 
-## Featured Project
+## About Me
 
-<table>
-  <tr>
-    <td width="100%">
-      <h3><a href="https://algolab-sepia.vercel.app">AlgoLab — Ensiklopedia Simulasi Interaktif Algoritma Informatika</a></h3>
-      Platform web pembelajaran visual interaktif berisi <strong>16 modul algoritma di 7 domain</strong> (<em>Computer Vision, SPK, Data Mining, Forecasting, Pathfinding, Machine Learning, NLP</em>) lengkap dengan visualisasi <strong>3D Isometric SVG</strong>, kalkulasi matematis nyata, sinkronisasi pseudocode, kuis evaluasi, dan referensi video belajar YouTube.<br/><br/>
-      <strong>Domain &amp; Modul:</strong> <code>CNN</code> · <code>ResNet-50</code> · <code>YOLO IoU/NMS</code> · <code>Sobel Edge</code> · <code>Vision Transformer</code> · <code>SAW</code> · <code>TOPSIS</code> · <code>K-Means</code> · <code>Apriori</code> · <code>DBSCAN</code> · <code>ARIMA(p,d,q)</code> · <code>Holt-Winters</code> · <code>A* Pathfinding</code> · <code>KNN</code> · <code>TF-IDF</code><br/><br/>
-      <a href="https://algolab-sepia.vercel.app"><strong>Buka Live Demo →</strong></a> &nbsp;|&nbsp; <a href="https://github.com/YudaHasibuan/ensiklopedia-Algo-Informatika"><strong>Lihat Source Code →</strong></a>
-    </td>
-  </tr>
-</table>
+- 💻 Software developer & researcher focusing on **Web Engineering**, **Machine Learning**, **IoT Systems**, and **GIS Recommendation Systems**.
+- 🎨 Interested in clean **UI/UX Design**, interactive data visualization, and scalable backend architectures.
+- 🛠️ Comfortable building end-to-end systems from **Python (Flask / Django / ML)** and **TypeScript (Next.js / React)** to **Docker & Cloud**.
 
 ---
 
