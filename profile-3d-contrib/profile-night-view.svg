@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="100%" height="300">
+  <defs>
+    <linearGradient id="skyBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#05070B"/>
+    </linearGradient>
+    <style>
+      @keyframes pulseBar {
+        0%, 100% { opacity: 0.85; }
+        50% { opacity: 1; }
+      }
+      .bar-glow { animation: pulseBar 3.2s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect width="900" height="300" rx="14" fill="url(#skyBg)" stroke="#1F2937" stroke-width="1.5"/>
+
+  <text x="36" y="38" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600">
+    3D CONTRIBUTION SKYLINE • @YudaHasibuan
+  </text>
+  <text x="864" y="38" text-anchor="end" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">
+    NIGHT VIEW • ISOMETRIC 3D
+  </text>
+
+  <!-- Isometric Base Plate -->
+  <polygon points="450,82 810,178 450,274 90,178" fill="#0B1120" stroke="#1E293B" stroke-width="1.2"/>
+
+  <!-- Isometric Skyline Pillars -->
+  <g class="bar-glow">
+    <!-- Row 1 (Back) -->
+    <polygon points="450,94 474,106 450,118 426,106" fill="#38BDF8" stroke="#7DD3FC" stroke-width="0.7"/>
+    <polygon points="426,106 450,118 450,148 426,136" fill="#0284C7" stroke="#7DD3FC" stroke-width="0.7"/>
+    <polygon points="474,106 450,118 450,148 474,136" fill="#0369A1" stroke="#7DD3FC" stroke-width="0.7"/>
+
+    <polygon points="505,108 529,120 505,132 481,120" fill="#10B981" stroke="#6EE7B7" stroke-width="0.7"/>
+    <polygon points="481,120 505,132 505,168 481,156" fill="#059669" stroke="#6EE7B7" stroke-width="0.7"/>
+    <polygon points="529,120 505,132 505,168 529,156" fill="#047857" stroke="#6EE7B7" stroke-width="0.7"/>
+
+    <polygon points="395,112 419,124 395,136 371,124" fill="#6366F1" stroke="#A5B4FC" stroke-width="0.7"/>
+    <polygon points="371,124 395,136 395,172 371,160" fill="#4F46E5" stroke="#A5B4FC" stroke-width="0.7"/>
+    <polygon points="419,124 395,136 395,172 419,160" fill="#4338CA" stroke="#A5B4FC" stroke-width="0.7"/>
+
+    <!-- Row 2 (Mid) -->
+    <polygon points="335,130 359,142 335,154 311,142" fill="#38BDF8" stroke="#7DD3FC" stroke-width="0.7"/>
+    <polygon points="311,142 335,154 335,196 311,184" fill="#0284C7" stroke="#7DD3FC" stroke-width="0.7"/>
+    <polygon points="359,142 335,154 335,196 359,184" fill="#0369A1" stroke="#7DD3FC" stroke-width="0.7"/>
+
+    <polygon points="450,126 476,139 450,152 424,139" fill="#10B981" stroke="#6EE7B7" stroke-width="0.7"/>
+    <polygon points="424,139 450,152 450,214 424,201" fill="#059669" stroke="#6EE7B7" stroke-width="0.7"/>
+    <polygon points="476,139 450,152 450,214 476,201" fill="#047857" stroke="#6EE7B7" stroke-width="0.7"/>
+
+    <polygon points="565,124 589,136 565,148 541,136" fill="#38BDF8" stroke="#7DD3FC" stroke-width="0.7"/>
+    <polygon points="541,136 565,148 565,198 541,186" fill="#0284C7" stroke="#7DD3FC" stroke-width="0.7"/>
+    <polygon points="589,136 565,148 565,198 589,186" fill="#0369A1" stroke="#7DD3FC" stroke-width="0.7"/>
+
+    <polygon points="625,148 649,160 625,172 601,160" fill="#6366F1" stroke="#A5B4FC" stroke-width="0.7"/>
+    <polygon points="601,160 625,172 625,204 601,192" fill="#4F46E5" stroke="#A5B4FC" stroke-width="0.7"/>
+    <polygon points="649,160 625,172 625,204 649,192" fill="#4338CA" stroke="#A5B4FC" stroke-width="0.7"/>
+
+    <!-- Row 3 (Front) -->
+    <polygon points="275,156 299,168 275,180 251,168" fill="#1E293B" stroke="#334155" stroke-width="0.7"/>
+    <polygon points="251,168 275,180 275,204 251,192" fill="#0F172A" stroke="#334155" stroke-width="0.7"/>
+    <polygon points="299,168 275,180 275,204 299,192" fill="#020617" stroke="#334155" stroke-width="0.7"/>
+
+    <polygon points="390,158 416,171 390,184 364,171" fill="#38BDF8" stroke="#7DD3FC" stroke-width="0.7"/>
+    <polygon points="364,171 390,184 390,228 364,215" fill="#0284C7" stroke="#7DD3FC" stroke-width="0.7"/>
+    <polygon points="416,171 390,184 390,228 416,215" fill="#0369A1" stroke="#7DD3FC" stroke-width="0.7"/>
+
+    <polygon points="510,162 534,174 510,186 486,174" fill="#10B981" stroke="#6EE7B7" stroke-width="0.7"/>
+    <polygon points="486,174 510,186 510,228 486,216" fill="#059669" stroke="#6EE7B7" stroke-width="0.7"/>
+    <polygon points="534,174 510,186 510,228 534,216" fill="#047857" stroke="#6EE7B7" stroke-width="0.7"/>
+  </g>
+</svg>
