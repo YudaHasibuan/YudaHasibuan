@@ -51,10 +51,6 @@
   <img src="https://trophy.ryglcloud.net/?username=YudaHasibuan&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Muhammad Yudya A Hasibuan's GitHub Trophies" />
 </p>
 
-<p align="center">
-  <img height="260em" src="https://github-readme-activity-graph.vercel.app/graph?username=YudaHasibuan&theme=tokyo-night&bg_color=0D1117&color=38BDF8&line=10B981&point=FFFFFF&area=true&hide_border=true&radius=10" alt="YudaHasibuan's Activity Graph" />
-</p>
-
 ---
 
 ## Languages & Tech Stack
